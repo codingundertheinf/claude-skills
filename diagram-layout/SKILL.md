@@ -14,7 +14,7 @@ description: Layout and styling conventions for architecture, deployment, and da
   5. External systems (upstream feeds, third-party APIs, external producers and scanners)
 - Nodes of one tier share a column: same centre x, same width. Leave out the column of an empty tier; don't keep a gap for it.
 - A tier may split into sub-columns only to keep connectors straight (for example, a second store one sub-column left of the first so its arrow can branch off). Keep sub-columns next to each other.
-- A boundary (cluster, VPC, zone) is a dashed container labelled top-left. It wraps whole columns or column segments. If it would split a tier column, put the column wholly inside or wholly outside it.
+- A boundary (cluster, VPC, zone) is a container with a solid (not dashed or dotted) border, labelled top-left. It wraps whole columns or column segments. If it would split a tier column, put the column wholly inside or wholly outside it.
 - An external system that has its own tiers (for example, a producer → queue → consumer chain outside the boundary) keeps that internal order inside the external column region. Align it with the row it connects to.
 
 ## Rows
